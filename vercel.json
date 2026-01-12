@@ -2,18 +2,8 @@
   "version": 2,
   "routes": [
     {
-      "src": "/api/cron-update",
-      "dest": "/api/cron-update.js"
-    },
-    {
       "src": "/(.*)",
       "dest": "/api/index.js"
-    }
-  ],
-  "crons": [
-    {
-      "path": "/api/cron-update",
-      "schedule": "*/5 * * * *"
     }
   ]
 }
